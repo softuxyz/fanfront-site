@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>FanFront: every Fandom wiki, none of the clutter</title>
+	<meta name="description" content="FanFront is a free, open-source, self-hosted front end for Fandom wikis. Search any wiki, read without ads or pop-ups, and edit with a live preview." />
+	<meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)" />
+	<meta name="theme-color" content="#141312" media="(prefers-color-scheme: dark)" />
+	<meta property="og:title" content="FanFront: every Fandom wiki, none of the clutter" />
+	<meta property="og:description" content="Search any Fandom wiki, read without ads or pop-ups, and edit with a live preview. Free, open source and self-hosted." />
+	<meta property="og:image" content="assets/og.jpg" />
+	<meta property="og:type" content="website" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+	<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+	<header class="nav">
+		<div class="wrap nav-inner">
+			<a class="brand" href="#top" aria-label="FanFront home">
+				<img src="assets/logo.svg" alt="" width="30" height="26" />
+				<span>FanFront</span>
+			</a>
+			<nav aria-label="Sections">
+				<a href="#features">Features</a>
+				<a href="#self-host">Self-host</a>
+				<a href="#faq">FAQ</a>
+				<a class="gh" href="https://github.com/softuxyz/fanfront">
+					<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+					GitHub
+				</a>
+			</nav>
+		</div>
+	</header>
+
+	<main id="top">
+		<section class="hero">
+			<div class="glow" aria-hidden="true"></div>
+			<div class="wrap hero-inner">
+				<p class="eyebrow">Free &amp; open source · Self-hosted</p>
+				<h1>Every Fandom wiki.<br /><em>None of the clutter.</em></h1>
+				<p class="lede">
+					FanFront is a clean front end for Fandom. Search any wiki, read it without ads,
+					autoplay videos, cookie walls or “are you a kid?” prompts, and edit with a live preview.
+				</p>
+				<div class="ctas">
+					<a class="btn primary" href="#self-host">Run your own</a>
+					<a class="btn" href="https://github.com/softuxyz/fanfront">View on GitHub</a>
+				</div>
+			</div>
+
+			<div class="wrap">
+				<figure class="window video">
+					<div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+					<video
+						src="assets/intro.mp4"
+						poster="assets/intro-poster.webp"
+						controls
+						playsinline
+						preload="metadata"
+						width="1920"
+						height="1080"
+					></video>
+					<figcaption>The 30-second intro (with sound)</figcaption>
+				</figure>
+			</div>
+		</section>
+
+		<section class="gone">
+			<div class="wrap">
+				<h2 class="center">What you <em>won't</em> see</h2>
+				<ul class="chips" aria-label="Things FanFront removes">
+					<li>Banner ads</li>
+					<li>Autoplay videos</li>
+					<li>Cookie walls</li>
+					<li>“Are you a kid or a teacher?”</li>
+					<li>Trackers</li>
+					<li>Sign-up nags</li>
+					<li>Sidebars of “trending” fluff</li>
+				</ul>
+				<p class="center muted">What's left is the wiki: the article, its infobox, a table of contents and your edit button.</p>
+			</div>
+		</section>
+
+		<section id="features" class="features">
+			<div class="wrap">
+				<article class="feature">
+					<div class="copy">
+						<p class="kicker">Search</p>
+						<h2>Any wiki on Fandom, one search box</h2>
+						<p>Type a name and FanFront searches Fandom's whole wiki directory as you type, in every language. Paste any Fandom link and you land on the same page here.</p>
+					</div>
+					<figure class="window"><div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div><img src="assets/search.webp" alt="Search results for “minecraft” showing wikis in many languages" loading="lazy" width="1440" height="900" /></figure>
+				</article>
+
+				<article class="feature flip">
+					<div class="copy">
+						<p class="kicker">Read</p>
+						<h2>Just the article</h2>
+						<p>Infoboxes, tabbers, collapsible sections and galleries all work, without running Fandom's scripts. A sticky table of contents keeps long pages easy to get around.</p>
+					</div>
+					<figure class="window"><div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div><img src="assets/article.webp" alt="The Creeper article on the Minecraft wiki, shown cleanly in FanFront" loading="lazy" width="1440" height="900" /></figure>
+				</article>
+
+				<article class="feature">
+					<div class="copy">
+						<p class="kicker">Edit</p>
+						<h2>Edit with a live preview</h2>
+						<p>Edit a whole page or one section, preview it, see your changes as a diff, then save. Undo, rollback and restoring old versions are one click. Log in with a Fandom bot password, which you can revoke any time.</p>
+					</div>
+					<figure class="window"><div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div><img src="assets/editor.webp" alt="The section editor with Write, Preview and Changes tabs" loading="lazy" width="1440" height="900" /></figure>
+				</article>
+
+				<article class="feature flip">
+					<div class="copy">
+						<p class="kicker">Comfort</p>
+						<h2>Dark mode. Phone-ready.</h2>
+						<p>Readable type, a dark theme that covers the wiki content too, and a layout that fits your phone. FanFront remembers the wikis you were reading.</p>
+					</div>
+					<div class="pair">
+						<figure class="window"><div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div><img src="assets/article-dark.webp" alt="An article in dark mode" loading="lazy" width="1440" height="900" /></figure>
+						<figure class="phone"><img src="assets/mobile.webp" alt="An article on a phone" loading="lazy" width="780" height="1688" /></figure>
+					</div>
+				</article>
+			</div>
+		</section>
+
+		<section class="more">
+			<div class="wrap">
+				<h2 class="center">Everything else you use on Fandom</h2>
+				<div class="grid">
+					<div><h3>Discussions</h3><p>Browse and post in a wiki's Discussions, with polls and images.</p></div>
+					<div><h3>Comments &amp; walls</h3><p>Article comments and message walls, in the same clean layout.</p></div>
+					<div><h3>History &amp; diffs</h3><p>Page history, side-by-side diffs and recent changes for the whole wiki.</p></div>
+					<div><h3>Page tools</h3><p>What links here, page info, purge, move, delete, protect and upload.</p></div>
+					<div><h3>Your account</h3><p>Watchlist, contributions, notifications and profile pages.</p></div>
+					<div><h3>Special pages</h3><p>All pages, new pages, logs, files, categories and maintenance reports.</p></div>
+				</div>
+			</div>
+		</section>
+
+		<section id="self-host" class="selfhost">
+			<div class="wrap narrow">
+				<h2 class="center">Run your own in a minute</h2>
+				<p class="center muted">FanFront is one small Node.js server with no database. Run it on your computer, a home server, a Raspberry Pi or a VPS.</p>
+
+				<div class="tabs" role="tablist" aria-label="Install method">
+					<button role="tab" aria-selected="true" aria-controls="t-docker" id="b-docker">Docker</button>
+					<button role="tab" aria-selected="false" aria-controls="t-node" id="b-node" tabindex="-1">Node.js</button>
+				</div>
+				<div class="code" role="tabpanel" id="t-docker" aria-labelledby="b-docker">
+					<button class="copy-btn" type="button">Copy</button>
+<pre><code>git clone https://github.com/softuxyz/fanfront.git
+cd fanfront
+docker compose up -d --build</code></pre>
+				</div>
+				<div class="code" role="tabpanel" id="t-node" aria-labelledby="b-node" hidden>
+					<button class="copy-btn" type="button">Copy</button>
+<pre><code>git clone https://github.com/softuxyz/fanfront.git
+cd fanfront
+npm install
+npm run build
+npm start</code></pre>
+				</div>
+				<p class="center">Then open <code>http://localhost:3000</code>.</p>
+				<p class="center"><a href="https://github.com/softuxyz/fanfront/blob/main/docs/self-hosting.md">Self-hosting guide →</a> <span class="muted">Your own domain with HTTPS, systemd, keeping it private, and hosting platforms.</span></p>
+			</div>
+		</section>
+
+		<section id="faq" class="faq">
+			<div class="wrap narrow">
+				<h2 class="center">Questions</h2>
+				<details>
+					<summary>Is FanFront made by Fandom?</summary>
+					<p>No. It's an independent open-source project that uses Fandom's public API. Wiki content belongs to its authors and is shown under each wiki's license, usually CC BY-SA.</p>
+				</details>
+				<details>
+					<summary>Is it free?</summary>
+					<p>Yes. FanFront is MIT licensed. You run it on your own machine or server.</p>
+				</details>
+				<details>
+					<summary>Can I log in and edit?</summary>
+					<p>Yes, with a Fandom <em>bot password</em> made at <code>Special:BotPasswords</code>. It only has the rights you tick, you can revoke it any time, and FanFront keeps it in memory only, never on disk.</p>
+				</details>
+				<details>
+					<summary>Why do I need a server? Can't it be a static site?</summary>
+					<p>Browsers block most direct requests to Fandom from other websites, and logging in needs a cookie jar on the server. So FanFront runs a small server that fetches and cleans each page. This website is static; the app itself isn't.</p>
+				</details>
+				<details>
+					<summary>Does it track me?</summary>
+					<p>No analytics and no trackers. FanFront doesn't even send a referrer to Fandom's image server, so Fandom can't tell which page you're reading.</p>
+				</details>
+				<details>
+					<summary>A wiki looks wrong. What now?</summary>
+					<p>Some wikis use custom widgets that rely on Fandom's JavaScript, which FanFront doesn't run. <a href="https://github.com/softuxyz/fanfront/issues">Open an issue</a> with a link and we'll take a look.</p>
+				</details>
+			</div>
+		</section>
+	</main>
+
+	<footer class="foot">
+		<div class="wrap foot-inner">
+			<div class="brand small"><img src="assets/logo.svg" alt="" width="22" height="19" /><span>FanFront</span></div>
+			<p class="muted">MIT licensed · <a href="https://github.com/softuxyz/fanfront">Source on GitHub</a><br />Not affiliated with or endorsed by Fandom.</p>
+		</div>
+	</footer>
+
+	<script>
+		// Install-method tabs
+		const tabs = [...document.querySelectorAll('[role="tab"]')];
+		function select(tab) {
+			tabs.forEach((t) => {
+				const on = t === tab;
+				t.setAttribute('aria-selected', on);
+				t.tabIndex = on ? 0 : -1;
+				document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+			});
+		}
+		tabs.forEach((t, i) => {
+			t.addEventListener('click', () => select(t));
+			t.addEventListener('keydown', (e) => {
+				if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+				const next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+				select(next);
+				next.focus();
+			});
+		});
+		// Copy buttons
+		document.querySelectorAll('.copy-btn').forEach((b) => {
+			b.addEventListener('click', async () => {
+				try {
+					await navigator.clipboard.writeText(b.parentElement.querySelector('code').textContent);
+					b.textContent = 'Copied';
+				} catch {
+					b.textContent = 'Select & copy';
+				}
+				setTimeout(() => (b.textContent = 'Copy'), 1600);
+			});
+		});
+	</script>
+</body>
+</html>
