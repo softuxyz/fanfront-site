@@ -238,6 +238,36 @@ npm start</code></pre>
 				setTimeout(() => (b.textContent = 'Copy'), 1600);
 			});
 		});
+		// 🥚 Click the logo exactly 7 times, then Self-host twice (no more than 3s between clicks).
+		(() => {
+			const brand = document.querySelector('.nav .brand');
+			const selfHost = document.querySelector('.nav a[href="#self-host"]');
+			let logo = 0;
+			let host = 0;
+			let last = 0;
+			const reset = () => (logo = host = 0);
+			document.addEventListener(
+				'click',
+				(e) => {
+					const now = Date.now();
+					if (now - last > 3000) reset();
+					last = now;
+					if (brand.contains(e.target)) {
+						if (host) reset();
+						logo++;
+					} else if (selfHost.contains(e.target) && logo === 7) {
+						if (++host === 2) {
+							e.preventDefault();
+							reset();
+							location.href = 'https://x.com/altulige/status/2127758107338235970';
+						}
+					} else {
+						reset();
+					}
+				},
+				true
+			);
+		})();
 	</script>
 </body>
 </html>
